@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(to bottom right, rgb(85, 171, 199),rgb(252, 247, 247),
+    rgb(232, 110, 151), rgb(238, 243, 238), lightgreen );
+    height: 100vh;  
+}
+h1{
+    color: rgba(227, 59, 123, 0.984);
+}
+img{
+  margin-top: 50px;
+  cursor: pointer;
+  filter: brightness();
+  transition: 0.3s;
+}
+img:hover{
+      transform: scale(1.03);
+}
+img:active{
+     transform: scale(1.08);
+}
+#click{
+    text-decoration: none;
+    font-size: 40px;
+}
+
+#num{
+    color: #fff;
+    font-size: 60px;
+    opacity: 50;
+    font-weight: bold;
+    filter: brightness(150%);
+    text-shadow:   0 0 30px rgba(227, 59, 168, 0.984);
+}
